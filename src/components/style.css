@@ -1,0 +1,128 @@
+/* Page base */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+/* Form container */
+.formFields {
+  width: 350px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Labels */
+.formFields > div {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Inputs */
+.formFields input[type="text"] {
+  width:100%;
+  padding: 8px;
+  margin-top: 6px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.formFields input[type="text"]:focus {
+  border-color: #007bff;
+}
+
+/* Error messages */
+.formFields div:nth-child(3),
+.formFields div:nth-child(6),
+.formFields div:nth-child(9),
+.formFields div:last-child {
+  color: red;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+/* Hobbies section */
+.setHobbies {
+  margin-top: 15px;
+  
+}
+
+.setHobbies>.forInputHobbies {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f1f1f1;
+  padding: 6px 10px;
+  margin-top: 5px;
+  border-radius: 4px;
+}
+
+/* Delete button */
+.deletebtn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.deletebtn:hover {
+  background: darkred;
+}
+
+/* Add hobbies button */
+.setHobbies input[type="submit"],
+.setHobbies input[type="button"] {
+  padding: 6px 10px;
+  border: none;
+  background: #28a745;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.setHobbies input[type="submit"]:hover {
+  background: #218838;
+}
+
+/* Submit button */
+.submit-btn {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 30px;
+  font-size: 16px;
+  border: none;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.submit-btn:hover {
+  background: #0056b3;
+}
+.mainlog{
+  max-width:350px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.logcard{
+   display: grid;
+   grid-template-columns:1fr 1fr;
+   align-items: center;
+   box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+   padding:10px;
+   margin-top:10px;
+   border-radius:10px;
+}
+.toDoList{
+    width: 350px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+    background-color: #ffffff;
+    border-radius:10px;
+    padding:10px;
+}

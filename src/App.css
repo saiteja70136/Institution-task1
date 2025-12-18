@@ -1,0 +1,10 @@
+.buttonStyle{
+  background-color: rgb(60, 60, 245);
+  border: none;
+  height:50px;
+  border-radius:10px;
+  width:150px;
+  color: white;
+  margin-top:10px;
+  font-weight: bold;
+}
